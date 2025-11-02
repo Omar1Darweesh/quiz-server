@@ -1,0 +1,13 @@
+{
+  "name": "quiz-server",
+  "version": "1.0.0",
+  "description": "Multiplayer quiz backend using WebSocket",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0",
+    "ws": "^8.18.3"
+  }
+}
